@@ -1,140 +1,128 @@
+<div align="center">
+
 # 👋 Hi, I'm Arib Qureshi
 
-### AI / ML Engineer | Machine Learning | Generative AI | RAG | MLOps
+### AI / ML Engineer • Generative AI • RAG • MLOps
 
-I build practical, end-to-end AI and Machine Learning systems with a focus on turning data and research ideas into deployable applications.
+**Building intelligent systems from data to deployment.**
 
-My current interests include **Machine Learning, Generative AI, Retrieval-Augmented Generation (RAG), AI Agents, Explainable AI, and MLOps**.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AribQureshi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 
----
-
-## 🚀 About Me
-
-- 🎓 Focused on **Artificial Intelligence & Machine Learning**
-- 🧠 Building projects across **ML, Deep Learning, NLP, GenAI and RAG**
-- ⚙️ Interested in **production-oriented ML and MLOps**
-- 📊 Experienced with data analysis, feature engineering and predictive modeling
-- 🔬 Exploring **Explainable AI and Multi-Agent systems**
-- 🚀 Currently building **GridSense — Regional Energy Demand Forecasting & Model Diagnostics Platform**
-- 🎯 Goal: Build reliable, explainable and deployable AI systems
+</div>
 
 ---
 
-## 🛠️ Technical Skills
+## 🧠 About Me
+
+I'm an **AI/ML-focused developer** interested in building practical, explainable, and deployable intelligent systems.
+
+My work and learning journey spans:
+
+**Machine Learning → Deep Learning → NLP → Generative AI → RAG → AI Agents → MLOps**
+
+I enjoy taking projects beyond experimentation and working toward complete systems involving **data, models, APIs, deployment, and monitoring**.
+
+---
+
+## ⚡ Tech Stack
 
 ### Programming & Data
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
 ### Machine Learning & AI
 
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189C37?style=for-the-badge)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189C37?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 
-**Supervised Learning • Unsupervised Learning • Feature Engineering • Model Evaluation • Time-Series Forecasting**
+`Supervised Learning` · `Unsupervised Learning` · `Feature Engineering` · `Model Evaluation` · `Time-Series`
 
 ### Generative AI
 
-![GenAI](https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge)
-![NLP](https://img.shields.io/badge/NLP-00A67E?style=for-the-badge)
+![GenAI](https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-0891B2?style=flat-square)
+![NLP](https://img.shields.io/badge/NLP-059669?style=flat-square)
 
-**LLM Applications • RAG Systems • NLP • AI Agents • Explainable AI**
+`LLMs` · `RAG` · `Embeddings` · `Vector Search` · `NLP` · `AI Agents`
 
-### Data Engineering
+### Data Engineering & MLOps
 
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-**PySpark • Distributed Data Processing • Large-Scale ML**
-
-### MLOps & Deployment
-
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-**Experiment Tracking • Model Serving • APIs • Containerization • ML Pipelines**
+`PySpark` · `Experiment Tracking` · `Model Serving` · `APIs` · `Containerization`
 
 ---
 
-# 🔥 Featured Projects
+# 🚀 Featured Projects
 
-## ⚡ GridSense — Regional Energy Demand Forecasting
+### ⚡ GridSense
 
-> An end-to-end Machine Learning platform for forecasting regional electricity demand and diagnosing model performance.
+**Regional Energy Demand Forecasting & Model Diagnostics Platform**
 
-**Focus:**  
-`Time-Series Forecasting` `Feature Engineering` `Model Diagnostics` `Anomaly Detection` `Explainable AI` `MLOps`
+An end-to-end ML platform for regional electricity demand forecasting, anomaly detection, explainability, and model diagnostics.
 
-🔗 **Repository:** [GridSense](https://github.com/AribQureshi/gridsense)
+**Focus:** `Time-Series` `Forecasting` `Anomaly Detection` `Explainable AI` `MLOps`
 
----
-
-## 🛡️ Fraud Detection with Apache Spark & Machine Learning
-
-> A scalable fraud detection system combining distributed data processing with Machine Learning to identify suspicious transaction patterns.
-
-**Focus:**  
-`PySpark` `Machine Learning` `Data Processing` `Feature Engineering` `Fraud Detection`
-
-🔗 **Repository:** [View Project](https://github.com/AribQureshi)
+[View Repository →](https://github.com/AribQureshi/gridsense)
 
 ---
 
-## 🌱 IoT Smart Farming
+### 🛡️ Fraud Detection with Apache Spark
 
-> An intelligent agriculture project combining IoT data and Machine Learning to support data-driven farming decisions.
+A distributed machine learning workflow for processing transaction data and identifying potentially fraudulent patterns.
 
-**Focus:**  
-`IoT` `Machine Learning` `Data Analysis` `Predictive Analytics`
-
-🔗 **Repository:** [View Project](https://github.com/AribQureshi)
+**Focus:** `PySpark` `Machine Learning` `Feature Engineering` `Fraud Detection`
 
 ---
 
-## 🤖 AI / RAG Applications
+### 🌱 IoT Smart Farming
 
-> Exploring Retrieval-Augmented Generation and LLM-based systems for building knowledge-aware AI applications.
+An intelligent agriculture project exploring how IoT-generated data and Machine Learning can support predictive and data-driven farming decisions.
 
-**Focus:**  
-`RAG` `NLP` `LLMs` `Embeddings` `Information Retrieval` `Generative AI`
-
-🔗 **Repository:** [View Projects](https://github.com/AribQureshi)
+**Focus:** `IoT` `Machine Learning` `Predictive Analytics`
 
 ---
 
-# 🔬 Current Research Direction
+### 🤖 AI & RAG Applications
 
-### Explainable Multi-Agent + Multi-RAG AI for Cybersecurity
+Exploring LLM-powered applications that combine retrieval, contextual knowledge, and generation to build more useful AI systems.
 
-I'm exploring an advanced AI architecture combining:
+**Focus:** `RAG` `NLP` `LLMs` `Embeddings` `Information Retrieval`
+
+---
+
+# 🔬 Current Direction
+
+## Explainable Multi-Agent + Multi-RAG AI
+
+Exploring an advanced AI architecture for **cybersecurity incident detection, investigation, and response planning**.
 
 ```text
-                ┌─────────────────────┐
-                │   Security Events   │
-                └──────────┬──────────┘
+                    SECURITY EVENTS
                            │
                            ▼
-                ┌─────────────────────┐
-                │ Incident Detection  │
-                └──────────┬──────────┘
+                  ┌─────────────────┐
+                  │ DETECTION AGENT │
+                  └────────┬────────┘
                            │
              ┌─────────────┼─────────────┐
              ▼             ▼             ▼
-        Investigation   Knowledge     Threat
-           Agent         Agent        Analysis
+        THREAT AGENT   KNOWLEDGE RAG   INVESTIGATION
              │             │             │
              └─────────────┼─────────────┘
                            ▼
                   ┌─────────────────┐
-                  │ Response Agent  │
+                  │ RESPONSE AGENT  │
                   └────────┬────────┘
                            ▼
-                  Explainable Response
+                  EXPLAINABLE RESPONSE
